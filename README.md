@@ -53,3 +53,7 @@ The proof system rests on SHA-3 and SHAKE from FIPS 202 and a prime field low de
 ## Governance and license
 
 Governed by the crypto policy, POLICY-crypto, in the Quantova-Specs repository. Dual licensed under Apache 2.0 and MIT.
+
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
